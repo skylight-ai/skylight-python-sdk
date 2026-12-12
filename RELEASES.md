@@ -59,3 +59,13 @@ Based on:
 - [python v0.1.0] .
 ### Releases
 - [PyPI v0.1.0] https://pypi.org/project/skylight-sdk/0.1.0 - .
+
+## 2026-12-12 13:08:56
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.3 (2.973.1) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [python v0.2.0] .
+### Releases
+- [PyPI v0.2.0] https://pypi.org/project/skylight-sdk/0.2.0 - .
